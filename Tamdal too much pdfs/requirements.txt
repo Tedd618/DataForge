@@ -1,0 +1,8 @@
+pandas
+openpyxl
+pdf2image
+openai
+anthropic
+Pillow
+tk
+google-genai
